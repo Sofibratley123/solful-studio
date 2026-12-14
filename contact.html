@@ -21,7 +21,7 @@
         <h2>Contact</h2>
         <p>Interested in working together? Let's connect!</p>
 
-        <form>
+        <form onsubmit="event.preventDefault(); alert('Thank you! Your test form is complete.'); this.reset();">
             <label for="name">Name:</label><br>
             <input type="text" id="name" name="name" required><br><br>
 
